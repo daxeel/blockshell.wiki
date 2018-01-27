@@ -1,3 +1,5 @@
+<img src="https://image.ibb.co/iSEuww/Logomakr_0w_Wt_Ik.png" height="100">
+
 ## Introduction
 Blockshell works on blockchain concepts and it creates a tiny blockchain in your local system. So, you will actually learn the concepts like blocks, mining, hashing, proof of work and lot more.
 
@@ -94,6 +96,9 @@ Output
 ```
 
 ## Launch Blockshell Web
+
+<img src="https://camo.githubusercontent.com/c9b552114993e55b13a1f6c6a25b47a4c02a3572/68747470733a2f2f707265766965772e6962622e636f2f695a61356a472f53637265656e5f53686f745f323031385f30315f32355f61745f31315f32355f32325f504d2e706e67">
+
 Blockshell comes with built-in Blockchain web explorer. You can search blocks and data in your blockchain from your web browser.
 
 Open new terminal, go to cloned Blockshell directory and run web.py python script.
