@@ -92,3 +92,13 @@ Output
 	'data': 'hello blockchain'
 }
 ```
+
+## Launch Blockshell Web
+Blockshell comes with built-in Blockchain web explorer. You can search blocks and data in your blockchain from your web browser.
+
+Open new terminal, go to cloned Blockshell directory and run web.py python script.
+```
+python web.py
+```
+
+Go to localhost 127.0.0.1:5000 in browser and give it a shot!
