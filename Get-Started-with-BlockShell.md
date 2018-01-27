@@ -1,4 +1,4 @@
-<img src="https://image.ibb.co/iSEuww/Logomakr_0w_Wt_Ik.png" height="100">
+<img src="https://image.ibb.co/dHkZyb/Logomakr_3_Of_FH7.png" height="100">
 
 ## Introduction
 Blockshell works on blockchain concepts and it creates a tiny blockchain in your local system. So, you will actually learn the concepts like blocks, mining, hashing, proof of work and lot more.
