@@ -1,18 +1,18 @@
 <img src="https://image.ibb.co/dHkZyb/Logomakr_3_Of_FH7.png" height="100">
 
-## Introduction
+## 🏁  Introduction
 Blockshell works on blockchain concepts and it creates a tiny blockchain in your local system. So, you will actually learn the concepts like blocks, mining, hashing, proof of work and lot more.
 
 So, with blockshell you will be creating blocks with simple commands and rest of the tasks will be handled by Blockshell. In this wiki I will try to explain how Blockshell works behind every commands and how it is executing blockchain.
 
-Let,s get start! 
+Let's get start! 
 
-## Initialize New Blockchain
+## 🆕  Initialize New Blockchain
 First we will initialize the new blockchain with following command in blockshell CLI.
 ```
 [BLOCKSHELL] $ blockshell init --difficulty 3
 ```
-Above commands initializes new blockchain and creates **chain.txt** in your working directory where our blockchain data will be stored. You can compare this chain.txt file as real world blockchain's **ledger**.
+Above command initializes new blockchain and creates **chain.txt** in your working directory where our blockchain data will be stored. You can compare this chain.txt file as real world blockchain's **ledger**.
 
 **--difficulty** number indicates the difficulty level for blockchain's proof of work. More the number, more time will be taken to mine new block in our blockchain.
 
@@ -23,7 +23,7 @@ Eg. hash
 0002fdd96ffec46277a753fa983773599c816dcf100c956afae0a4853fd1ce32
 ```
 
-## Mine First Block
+## ⛏️  Mine First Block
 Let's store some data and Mine very first block of our blockchain by doing PoW.
 
 ```
@@ -40,11 +40,11 @@ Output
 
 Mining this block will depend on the difficulty level of the blockchain. Right now difficulty is of 3 and thats why our block mined in less than a second. After mining action, we received hash of that block with 3 initials as zero as difficulty is 3.
 
-## Genesis Blocks
-First block in blockchain is known as Genesis block and which is created manually at the time of blokchain development. In out case creation of this genesis block is handled by Blockshell. When we initialized the blockchain, it also created genesis block. Lets check this out.
+## 📦  Genesis Blocks
+First block in blockchain is known as Genesis block and which is created manually at the time of blockchain development. In our case, creation of this genesis block is handled by Blockshell. When we initialized the blockchain, it also created genesis block. Lets check this out.
 
-## Explore Blockchain
-Now, we have 2 blocks in out blockchain. First is **genesis block** and other we created and that contains data **hello blockchain**
+## 🕸️  Explore Blockchain
+Now, we have 2 blocks in our blockchain. First is **genesis block** and other we created in previous step and that contains data **hello blockchain**
 
 List all blocks in blockchain with following command
 ```
@@ -58,10 +58,10 @@ Output
 000eea381e45c9f6c1c330cf991b5b1e7d15f739da3894b703e412881b2c2edd
 ```
 
-## View Block Data
-Let's check whats inside each block. For this Blockshell has **getblock** command.
+## ℹ️  View Block Data
+Let's check what's inside each block. For this Blockshell has **getblock** command.
 
-Here, 338a2d1ac1b8135283ae19a304b2b426b69b9caba7ef462f246fc577a0297230 is genesis block. Let's look inside our genesis block
+Here, **338a2d1ac1b8135283ae19a304b2b426b69b9caba7ef462f246fc577a0297230** is genesis block. Let's look inside our genesis block
 ```
 [BlockShell] $ getblock 338a2d1ac1b8135283ae19a304b2b426b69b9caba7ef462f246fc577a0297230
 ```
@@ -95,7 +95,7 @@ Output
 }
 ```
 
-## Launch Blockshell Web
+## 🌐  Launch Blockshell Web
 
 <img src="https://camo.githubusercontent.com/c9b552114993e55b13a1f6c6a25b47a4c02a3572/68747470733a2f2f707265766965772e6962622e636f2f695a61356a472f53637265656e5f53686f745f323031385f30315f32355f61745f31315f32355f32325f504d2e706e67">
 
